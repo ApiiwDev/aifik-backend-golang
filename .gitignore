@@ -1,0 +1,13 @@
+.env.*
+.env
+
+*.exe
+aifik-backend-golang
+app
+
+.vscode/
+.idea/
+
+vendor/
+go.work
+logs/
